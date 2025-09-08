@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Internet Pain Points</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 1100px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #1e3c72;
+            font-size: 36px;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+        
+        .pain-points {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .pain-point {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 15px;
+            padding: 25px;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .pain-point:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .pain-point::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: #e74c3c;
+        }
+        
+        .pain-number {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #e74c3c;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .pain-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        
+        .pain-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+        
+        .pain-description {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+            font-style: italic;
+        }
+        
+        .highlight-box {
+            grid-column: span 2;
+            background: #fee;
+            border: 2px dashed #e74c3c;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin: 10px 0;
+        }
+        
+        .highlight-box h3 {
+            color: #e74c3c;
+            margin: 0 0 10px 0;
+            font-size: 24px;
+        }
+        
+        .highlight-box p {
+            color: #721c24;
+            margin: 0;
+            font-size: 16px;
+        }
+        
+        .cta {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: #e74c3c;
+            color: white;
+            border-radius: 10px;
+            font-size: 24px;
+            font-weight: 700;
+        }
+        
+        @media (max-width: 768px) {
+            .pain-points {
+                grid-template-columns: 1fr;
+            }
+            .highlight-box {
+                grid-column: span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Is Your Home Internet Driving You Crazy?</h1>
+        <p class="subtitle">The Top 10 Problems Every Family Faces (And Yes, We Fix Them All)</p>
+        
+        <div class="pain-points">
+
+            <div class="pain-point">
+                <div class="pain-number">1</div>
+                <div class="pain-icon">🐌</div>
+                <div class="pain-title">Paying for Speed You Never Get</div>
+                <div class="pain-description">"1 Gbps plan but your kids' Zoom class still freezes?"</div>
+                <div class="pain-description">"Unplugging and plugging back in shouldn't be your morning routine"</div>
+            </div>
+
+             <div class="pain-point">
+                <div class="pain-number">2</div>
+                <div class="pain-icon">👨‍👩‍👧‍👦</div>
+                <div class="pain-title">No Control Over Kids' Internet</div>
+                <div class="pain-description">"Gaming until 3 AM on school nights? Accessing inappropriate content?"</div>
+            </div>
+
+            <div class="pain-point">
+                <div class="pain-number">3</div>
+                <div class="pain-icon">🌍</div>
+                <div class="pain-title">Traveling abroad?, work anywhere </div>
+                <div class="pain-description">"Anywhere in the world, appear online like you’re home."</div>
+                <div class="pain-description">"Banking, streaming, work tools - all blocked without proper VPN."</div>
+                
+            </div>
+            
+            
+            <div class="pain-point">
+                <div class="pain-number">4</div>
+                <div class="pain-icon">📵</div>
+                <div class="pain-title">The Wi-Fi Dead Zone Dilemma</div>
+                <div class="pain-description">"Why does the internet disappear in half your house?"</div>
+            </div>
+            
+            <div class="pain-point">
+                <div class="pain-number">5</div>
+                <div class="pain-icon">📱</div>
+                <div class="pain-title">Device Chaos</div>
+                <div class="pain-description">"40+ devices fighting for bandwidth - phones, tablets, TVs, doorbells, even the fridge!"</div>
+            </div>
+
+             <div class="pain-point">
+                <div class="pain-number">6</div>
+                <div class="pain-icon">🎮</div>
+                <div class="pain-title">Gaming Lag & Streaming Buffering</div>
+                <div class="pain-description">"Lost the match due to lag? 4K movie still buffering at 240p?"</div>
+            </div>
+            
+            <div class="highlight-box">
+                <h3>🔁 Still Buying Wi-Fi Repeaters & Extenders?</h3>
+                <p>They cut your speed in HALF (they repeat both ways). You need a real mesh network, not more band-aids.</p>
+            </div>
+            
+            <div class="pain-point">
+                <div class="pain-number">7</div>
+                <div class="pain-icon">🦠</div>
+                <div class="pain-title">Security Nightmare</div>
+                <div class="pain-description">"Installing antivirus on 20+ devices while scams and malware slip through?"</div>
+            </div>
+            
+            <div class="pain-point">
+                <div class="pain-number">8</div>
+                <div class="pain-icon">🏚️</div>
+                <div class="pain-title">Stone Age Infrastructure</div>
+                <div class="pain-description">"20-year-old cables, not enough ports, zero future-proofing?"</div>
+            </div>
+            
+            <div class="pain-point">
+                <div class="pain-number">9</div>
+                <div class="pain-icon">🔓</div>
+                <div class="pain-title">No Guest Wi-Fi = Security Risk</div>
+                <div class="pain-description">"Visitors can access your security cameras, smart locks, and personal devices?"</div>
+            </div>
+            
+           
+            <div class="pain-point">
+                <div class="pain-number">10</div>
+                <div class="pain-icon">☎️</div>
+                <div class="pain-title">ISP Support Nightmare</div>
+                <div class="pain-description">"45 minutes on hold to hear 'Have you tried turning it off and on?'"</div>
+            </div>
+        </div>
+        
+        <div class="cta">
+            Sound Familiar? We Have the Solution →
+        </div>
+    </div>
+</body>
+</html>
